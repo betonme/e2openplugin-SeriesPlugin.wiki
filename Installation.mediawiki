@@ -1,3 +1,4 @@
+
 Das PlugIn kann über den Feed (Erweiterungen verwalten) installiert werden oder manuell über ein ipkg. 
 
 Die aktuellen Informationen zum Plugin sind im Support Threads des
@@ -87,3 +88,4 @@ dann per FTP in folgenden Ordner der Dreambox übertragen:
 Change-Log:
 
 Siehe GitHub: [https://github.com/betonme/e2openplugin-SeriesPlugin/commits/master https://github.com/betonme/e2openplugin-.../commits/master]
+
