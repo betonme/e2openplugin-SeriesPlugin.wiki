@@ -55,36 +55,3 @@ Wenn man diese Option nicht bei jedem neuen AutoTimer gesondert aktivieren möch
 Dazu im AutoTimer-Plugin einfach die Menü-Taste drücken und die Option „Voreinstellungen neuer Timer bearbeiten“ aufrufen. Dort dann wieder ganz unten (evtl. erst auf Seite) die Option „Serien beschriften“ aktivieren und die Änderung mit der grünen Taste (OK) speichern.
 
 [[image:Bild 13 - AutoTimer Menue.jpg|494x309px]]
-
-
-
-
-
-# '''FAQ'''
-
-
-
-Problem: ein Timer bzw. eine Aufnahme hat keine Serieninformationen
-
-Lösungsmöglichkeiten:
-
-# Falls es ein AutoTimer ist, muss geprüft werden, ob in den Optionen des AutoTimers die Option „Serien beschriften“ aktiviert ist
-
-
-
-# Prüfen, ob die Informationen auf <nowiki>Wunschliste.de</nowiki> oder <nowiki>Fernsehserien.de</nowiki> überhaupt verfügbar sind und 
-
-
-
-# Prüfen, wie groß die Abweichung der Startzeit auf <nowiki>Wunschliste.de</nowiki> oder <nowiki>Fernsehserien.de</nowiki> ist (Voreingestellt max 15 Minuten).
-
-
-
-# Falls Wiederholungen nachts aufzeichnet werden, kann es durchaus vorkommen, dass keine Serieninformationen auf <nowiki>Wunscliste.de</nowiki> oder Fernsehsehserien vorliegen.
-
-
-# Falls Ihr den AutoTimer über das WebInterface verwendet und nach einem Suchlauf, nicht alle Timer Serieninformationen haben, wartet kurz und aktualisiert die Timerliste. 
-
-
-
-# Wenn es nach 24 Stunden nicht geht, dann testet die neue Test Funktion im Web Interface, da gibt es Details und Status Meldungen. Wenn das auch nicht weiterhilft, brauche ich ein SeriesPlugin Log.
