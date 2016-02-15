@@ -14,20 +14,12 @@ Unter folgender Adresse gibt es eine Anleitung, wie man ein IPKG manuell install
 
 
 Abhängigkeiten des Plugins – folgende Pakete sind erforderlich:
-
-
-
-python-difflib
-
-python-json
-
-python-html
-
-python-ctypes
-
-python-urllib
-
-python-xmlrpc
+* python-difflib
+* python-json
+* python-html
+* python-ctypes
+* python-urllib
+* python-xmlrpc
 
 
 
