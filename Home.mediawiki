@@ -1,7 +1,5 @@
 <center>'''SeriesPlugin''' ein PlugIn von @betonme</center>
 
-# '''Einleitung'''
-
 SeriesPlugin ist ein Plugin zum automatischen Erkennen der Serieninformationen zu:
 
 * einer laufenden Sendung im TV-Modus
@@ -13,8 +11,6 @@ Dabei ergänzt SeriesPlugin die vorliegenden EPG-Daten mittels Abfrage einer Dat
 * Staffel-Nummer (Season)
 * Folgen-Nummer  (Episode) 
 * Titel der Folge
-
-
 
 Diese Informationen können dann u.a. genutzt werden, um aktivierte AutoTimer, bereits bestehende Timerlisten oder bereits erstellte Aufnahmen automatisch mit diesen Angaben zu vervollständigen.
 
