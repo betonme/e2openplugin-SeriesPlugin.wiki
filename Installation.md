@@ -1,4 +1,4 @@
-# Allgemein
+## Allgemein
 Das PlugIn kann über den Feed (Erweiterungen verwalten) installiert werden oder manuell über ein ipkg. 
 
 Die aktuellen Informationen zum Plugin sind im Support Threads des
@@ -11,17 +11,13 @@ Unter folgender Adresse gibt es eine Anleitung, wie man ein IPKG manuell install
 
 [http://www.dream-multimedia-tv.de/download/HowTo-Plugins-installieren.pdf http://www.dream-multimedia-tv.de/download/HowTo-Plugins-installieren.pdf]
 
-
-
-# Abhängigkeiten des Plugins – folgende Pakete sind erforderlich:
+## Abhängigkeiten des Plugins – folgende Pakete sind erforderlich:
 * python-difflib
 * python-json
 * python-html
 * python-ctypes
 * python-urllib
 * python-xmlrpc
-
-
 
 Bei Nutzung des Gemini Plugins findet man das Extensions-Plugin in der Addons-Liste nur, wenn man in den Gemini-Einstellungen die Option „extra Plugins benutzen“ aktiviert hat.
 
@@ -33,7 +29,7 @@ Bei Nutzung des Gemini Plugins findet man das Extensions-Plugin in der Addons-Li
 
 
 
-# Manuelle Installation des Plugins:
+## Manuelle Installation des Plugins:
 
 Das SeriesPlugin ist kompatible zu OE2.0 und OE2.2. Es gibt keine unterschiedlichen Pakete!
 
@@ -61,7 +57,7 @@ dann per FTP in folgenden Ordner der Dreambox übertragen:
 
 
 
-# Manuelle Installation der Sprachdatei:'''
+## Manuelle Installation der Sprachdatei:'''
 
 '''
 
@@ -77,7 +73,7 @@ dann per FTP in folgenden Ordner der Dreambox übertragen:
 
 /usr/lib/enigma2/python/Plugins/Extensions/SeriesPlugin/locale/de/LC_MESSAGES/
 
-# Change-Log:
+## Change-Log:
 
 Siehe GitHub: [https://github.com/betonme/e2openplugin-SeriesPlugin/commits/master https://github.com/betonme/e2openplugin-.../commits/master]
 
