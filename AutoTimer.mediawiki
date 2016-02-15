@@ -1,0 +1,90 @@
+Ein besonderer Vorteil des SeriesPlugins ist die vollautomatische Integration in das AutoTimer-Plugin.
+
+Dadurch werden beim Erstellen von Timern durch das AutoTimer-Plugin automatisch die Serieninformationen zu den geplanten Aufnahmen (Timern) hinzugefügt.
+
+{| class="prettytable"
+|-
+|
+
+
+
+
+so sieht z.B. eine normale Timer-Liste ohne SeriesPlugin aus
+
+|
+[[image:Bild 12 - Timerliste 1a.jpg|378x339px]]
+
+|-
+|
+
+
+
+
+
+
+so sieht z.B. eine normale Timer-Liste mit SeriesPlugin aus
+
+
+
+(ergänzt durch Staffel, Folge und Folgentitel)
+
+|
+[[image:Bild 13 - Timerliste 2a.jpg|378x347px]]
+
+|}
+
+
+
+
+
+
+
+
+Im Ergebnis erhält man dann eine sehr übersichtliche Aufnahme-Liste.
+
+[[image:Bild 2 - Liste Aufnahmen.jpg|605x285px]]
+
+
+
+Dazu muss man in den Einstellungen des jeweiligen AutoTimers festlegen, dass beim Erstellen eines Aufnahme-Timers der Aufnahmetitel automatisch mit denSerieninformationen des SeriesPlugin ergänzt werden. Dazu muss in den Einstellungen des jeweiligen AutoTimers lediglich die Option „Serie beschriften“ (Option befindet sich ganz unten – erst auf Seite 2 sichtbar) aktiviert werden.
+
+[[image:Bild 11 - AT Serie beschriften.jpg|605x330px]]
+
+Wenn man diese Option nicht bei jedem neuen AutoTimer gesondert aktivieren möchte, kann man das in den globalen Einstellungen des AutoTimers als Standardwert für neue Timer festlegen.
+
+Dazu im AutoTimer-Plugin einfach die Menü-Taste drücken und die Option „Voreinstellungen neuer Timer bearbeiten“ aufrufen. Dort dann wieder ganz unten (evtl. erst auf Seite) die Option „Serien beschriften“ aktivieren und die Änderung mit der grünen Taste (OK) speichern.
+
+[[image:Bild 13 - AutoTimer Menue.jpg|494x309px]]
+
+
+
+
+
+# '''FAQ'''
+
+
+
+Problem: ein Timer bzw. eine Aufnahme hat keine Serieninformationen
+
+Lösungsmöglichkeiten:
+
+# Falls es ein AutoTimer ist, muss geprüft werden, ob in den Optionen des AutoTimers die Option „Serien beschriften“ aktiviert ist
+
+
+
+# Prüfen, ob die Informationen auf <nowiki>Wunschliste.de</nowiki> oder <nowiki>Fernsehserien.de</nowiki> überhaupt verfügbar sind und 
+
+
+
+# Prüfen, wie groß die Abweichung der Startzeit auf <nowiki>Wunschliste.de</nowiki> oder <nowiki>Fernsehserien.de</nowiki> ist (Voreingestellt max 15 Minuten).
+
+
+
+# Falls Wiederholungen nachts aufzeichnet werden, kann es durchaus vorkommen, dass keine Serieninformationen auf <nowiki>Wunscliste.de</nowiki> oder Fernsehsehserien vorliegen.
+
+
+# Falls Ihr den AutoTimer über das WebInterface verwendet und nach einem Suchlauf, nicht alle Timer Serieninformationen haben, wartet kurz und aktualisiert die Timerliste. 
+
+
+
+# Wenn es nach 24 Stunden nicht geht, dann testet die neue Test Funktion im Web Interface, da gibt es Details und Status Meldungen. Wenn das auch nicht weiterhilft, brauche ich ein SeriesPlugin Log.
