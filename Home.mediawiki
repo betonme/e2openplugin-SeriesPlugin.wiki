@@ -1,0 +1,39 @@
+<center>'''SeriesPlugin''' ein PlugIn von @betonme</center>
+
+# '''Einleitung'''
+
+SeriesPlugin ist ein Plugin zum automatischen Erkennen der Serieninformationen zu:
+
+* einer laufenden Sendung im TV-Modus
+* zu einer gespeicherten Aufnahme
+* zu einem geplanten Aufnahme-Timer
+
+Dabei ergänzt SeriesPlugin die vorliegenden EPG-Daten mittels Abfrage einer Datenbank im Internet unter Nutzung der Daten von [http://www.wunschliste.de/ www.wunschliste.de] und [http://www.fernsehserien.de/ www.fernsehserien.de] mit folgenden Informationen:
+
+* Staffel-Nummer (Season)
+* Folgen-Nummer  (Episode) 
+* Titel der Folge
+
+
+
+Diese Informationen können dann u.a. genutzt werden, um aktivierte AutoTimer, bereits bestehende Timerlisten oder bereits erstellte Aufnahmen automatisch mit diesen Angaben zu vervollständigen.
+
+Beispiel eines normalen Aufnahme-Titels für eine aufgezeichnete Fernsehserie:     
+
+''    The Big Bang Theory''
+
+Mit Hilfe des SeriesPlugins wird daraus dann folgender Aufnahme-Titel:
+
+''    The Big Bang Theory - S09E01 - Ehevollzug!''
+
+Somit ist es möglich, in eine unsortierte Aufnahmeliste sehr schnell Ordnung zu bringen.
+
+
+
+[[image:Bild 2 - Liste Aufnahmen.jpg|575x230px]]
+
+Bei einer laufenden Sendung im TV-Modus werden diese zusätzlichen  Informationen mit einem 
+
+langen Druck auf die „Info“-Taste angezeigt (diese Option muss in den SeriesPlugin-Einstellungen aktiviert sein). Die vorhandenen Angaben aus dem EPG werden dabei um die Information zu Staffel, Folge und Folgentitel ergänzt  - siehe rot umrandeter Bereich in nachfolgender Grafik des Info-Fensters.
+
+[[image:Bild 1 - InfoScreen_Text.jpg|559x441px]]
