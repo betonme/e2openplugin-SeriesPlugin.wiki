@@ -1,0 +1,87 @@
+Das SeriesPlugin dient der Erkennung von zusätzlichen Informationen (Staffel, Folge, Folgentitel) 
+
+zu einer laufenden Fernsehsendung, zu einer Fernsehsendung in der EPG-Liste, zu einer Aufnahme sowie zu geplanten Timern.
+
+Um zu einer Fernsehsendung  die zusätzlichen Informationen zu erhalten gibt es verschiedene Möglicheiten, die jedoch immer von den getätigten SeriesPlugin-Einstellungen abhängig sind.
+
+{| class="prettytable"
+|-
+| colspan="2" |
+* Im Einfach-EPG nach Druck auf die Menü-Taste (zeigt direkt das SeriesPlugin-Info-Fenster)
+
+|-
+| colspan="2" |
+* Im normalen TV-Modus langer Druck der Info-Taste und Auswahl von „Serieninfo anzeigen (SP)“
+
+|-
+|
+* In der Kanalauswahl-Liste  Druck auf die Menü-Taste und Auswahl von „Serieninfo anzeigen (SP)“
+
+|
+[[image:Bild 10 - Kanallistenmenue.jpg|372x303px]]
+
+|-
+|
+* Nach Aufruf des Erweiterungen-Menüs durch Auswahl  von „Serien-Info anzeigen (SP)“
+
+
+
+
+
+
+
+
+
+|
+[[image:Bild 9 - Erweiterungsmenue.jpg|369x341px]]
+
+|-
+|
+* Nach Aufruf des Erweiterungen-Menüs durch Auswahl  von „Prüfe Timerliste auf Serien Infos (SP)“
+
+
+
+
+
+
+
+
+
+|
+
+
+|}
+
+
+Bei Filmaufnahmen gibt es neben der Möglichkeit der Anzeige der zusätzlichen Informationen auch die Möglichkeit, die Aufnahme nachträglich unter Verwendung der zusätzlichen Informationen umzubenennen.
+
+Bei Nutzung des Enhanced Movie Center (EMC) besteht dabei sogar die Möglichkeit, mehrere Dateien zu markieren und in einem Rutsch umzubenennen.
+
+{| class="prettytable"
+|-
+|
+
+
+* In den Aufnahmen bei ausgewählter Aufnahme nach Druck auf die Menü-Taste und Auswahl 
+
+von „Serieninfo anzeigen (SP)“
+
+
+
+|
+[[image:Bild 8 - Menue Filmauswahl.jpg|380x326px]]
+
+|-
+|
+
+
+* In den Aufnahmen bei ausgewählter Aufnahme nach Druck auf die Menü-Taste und Auswahl 
+
+von „Serie(n) umbenennen (SP)“
+
+
+
+|
+
+
+|}
