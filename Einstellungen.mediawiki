@@ -63,77 +63,50 @@ Hier kann gewählt werden, wie der Aufnahmetitel gebildet wird. Die in unterschi
 Org = Originalwert
 
 Series = von SP ermittelter Serien-Name
-
+ <nowiki>
 S01E01 = mind. 2-stellige Angabe von Staffel/Episode
-
 S1E1 = mind. 1-stellige Angabe von Staffel/Episode
-
+</nowiki>
 SRaw bzw. ERaw = Angabe des kompletten von SP ermittelten Wert für Staffel/Episode (spielt z.B. eine Rolle bei Ausstrahlung von Doppelfolgen einer Serie)
 
 |-
 | colspan="2" |
 Beispiele zur Episoden-Vorlage für den Aufnahmetitel:
-
-
-
+ <nowiki>
 Org S01E01     =  „The Big Bang Theory S09E02“
-
 Org S1E1    =  „The Big Bang Theory S9E2“
-
 Org S01E01 Title     =  „The Big Bang Theory S09E02 Ehevollzug!“
-
 Org S1E1 Title     =  „The Big Bang Theory S9E2 Ehevollzug!“
-
 Org Title S01E01     =  „The Big Bang Theory Ehevollzug! S09E02“
-
 Org Title S1E1     =  „The Big Bang Theory Ehevollzug! S9E2“
-
 Org - S01E01 - Title     =  „The Big Bang Theory - S09E02 - Ehevollzug!“
-
 Org - S1E1 - Title     =  „The Big Bang Theory - S9E2 - Ehevollzug!“
-
 Series S01E01 Title     =  „The Big Bang Theory S09E02 Ehevollzug!“
-
-
+</nowiki>
 
 Unterschied zwischen Org und Series (z.B. bei Serien, wo die Folge/Nr. schon im Titel steht):
-
+ <nowiki>
 Org S01ERaw Title     =  „Sturm der Liebe (2395) S01E2395 Folge 2395“
-
 Series S01ERaw Title     =  „Sturm der Liebe S01E2395 Folge 2395“
-
-
+</nowiki>
 
 Beispiel zur Verwendung von ERaw bei Austrahlung von Doppelfolgen:
-
+ <nowiki>
 Series S01E01 Title     = „Zoo S01E12 Das Heilmittel/Die letzte Hoffnung“ 
-
 Series S01ERaw Title    = „Zoo S01E12/13 Das Heilmittel/Die letzte Hoffnung“ 
-
-
+</nowiki>
 
 Hinweis zum nachträglichen Umbenennen mit SeriesPlugin von bereits gespeicherten Aufnahmen:
 
-
-
 Hier gilt zu beachten, dass die Verwendung von „Org“ oder „Series“ unterschiedliche Auswirkungen auf den eigentlichen Dateinamen hat. Das betrifft jedoch nicht den angezeigten Namen in der Filmauswahl bzw. im EMC, sondern nur den im Hintergrund tatsächlich verwendeten Dateinamen im Aufnahme-Verzeichnis.
 
-
-
 - Dateiname der Aufnahme im Aufnahme-Verzeichnis:
-
 20160213 1200 - Pro7 HD - Futurama S07E09 Freier <nowiki>Wille.ts</nowiki>
 
-
-
 - neuer Dateiname nach Serien-Umbenennung mit der Vorlagen-Option „Org“:
-
 20160213 1200 - Pro7 HD - Futurama S07E09 Freier Wille S07-E09 Freier <nowiki>Wille.ts</nowiki>
 
-
-
 - neuer Dateiname nach Serien-Umbenennung mit der Vorlagen-Option „Series“
-
 Futurama S07-E09 Freier <nowiki>Wille.ts</nowiki>
 
 |-
@@ -157,13 +130,11 @@ Erläuterung für die Option „E2: Dateinamen-Zusammensetzung der Aufnahmen“:
 
 
 Lange Dateinamen = Datum Zeit – Sender – Episoden-Vorlage
-
 Bsp: „20160111 2009 - ProSieben HD - The Big Bang Theory - S09E02 - Ehevollzug!.ts“
 
 
 
 Kurze Dateinamen = Datum – Episoden-Vorlage
-
 Bsp: „20160111 - The Big Bang Theory - S09E02 - Ehevollzug!.ts“
 
 |-
@@ -179,24 +150,16 @@ Original = verwendeter Aufnahmepfad (dabei wird auch ein im AutoTimer anderes ge
 | colspan="2" |
 Hier sind zusätzlich noch die Vorlagen für „Kanal“ und „Service“ möglich:
 
-
-
+ <nowiki>
 Original/Series/01/         =  „/media/hdd/movie/The Big Bang Theory/09/“
-
 Original/Series/S01/        =  „/media/hdd/movie/The Big Bang Theory/S09/“
-
 Original/Series/Raw/        =  „/media/hdd/movie/The Big Bang Theory/09/“
-
 Original/Series/Season 01/              =  „/media/hdd/movie/The Big Bang Theory/Staffel 09/“
-
 Original/Series 01/              =  „/media/hdd/movie/The Big Bang Theory 09/“
-
 Original/Series S01/              =  „/media/hdd/movie/The Big Bang Theory S09/“
-
 Original/Series Season 01/              =  „/media/hdd/movie/The Big Bang Theory Staffel 09/“
-
 Original/Service/Series Season Raw/   
-
+</nowiki>
 =  „/media/hdd/movie/1:0:19:EF75:3F9:1:C00000:0/The Big Bang Theory Staffel 09/“
 
 Original/Channel/Series Season Raw/ 
