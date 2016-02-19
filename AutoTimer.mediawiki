@@ -60,6 +60,10 @@ Wenn der EPG Name zu sehr von dem Name bei Wunschliste.de abweicht gibt es einen
 
 Verwendet folgende AutoTimer Einstellungen:
 {| class="prettytable"
-|- Name || Name von Wunschliste.de|
-|- Match || Name oder Teil des EPG Namens|
+|- 
+| Name 
+| Name von Wunschliste.de
+|- 
+| Match 
+| Name oder Teil des EPG Namens
 |}
