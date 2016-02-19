@@ -55,3 +55,11 @@ Wenn man diese Option nicht bei jedem neuen AutoTimer gesondert aktivieren möch
 Dazu im AutoTimer-Plugin einfach die Menü-Taste drücken und die Option „Voreinstellungen neuer Timer bearbeiten“ aufrufen. Dort dann wieder ganz unten (evtl. erst auf Seite) die Option „Serien beschriften“ aktivieren und die Änderung mit der grünen Taste (OK) speichern.
 
 [[image:Bild 13 - AutoTimer Menue.jpg|494x309px]]
+
+Wenn der EPG Name zu sehr von dem Name bei Wunschliste.de abweicht gibt es einen Trick, so dass dieser Timer trotzdem umbenannt werden kann.
+
+Verwendet folgende AutoTimer Einstellungen:
+{| class="prettytable"
+|- Name || Name von Wunschliste.de|
+|- Match || Name oder Teil des EPG Namens|
+|}
