@@ -37,10 +37,8 @@ Mit Hilfe des SeriesPlugins wird daraus dann folgender Aufnahme-Titel:
 Somit ist es möglich, in eine unsortierte Aufnahmeliste sehr schnell Ordnung zu bringen.
 
 
-[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image002.jpg|575x230px|Liste Aufnahmen]]
-
-Bei einer laufenden Sendung im TV-Modus werden diese zusätzlichen  Informationen mit einem 
-
-langen Druck auf die „Info“-Taste angezeigt (diese Option muss in den SeriesPlugin-Einstellungen aktiviert sein). Die vorhandenen Angaben aus dem EPG werden dabei um die Information zu Staffel, Folge und Folgentitel ergänzt  - siehe rot umrandeter Bereich in nachfolgender Grafik des Info-Fensters.
-
 [[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image001.jpg|559x441px|InfoScreen]]
+
+Bei einer laufenden Sendung im TV-Modus werden diese zusätzlichen  Informationen mit einem langen Druck auf die „Info“-Taste angezeigt (diese Option muss in den SeriesPlugin-Einstellungen aktiviert sein). Die vorhandenen Angaben aus dem EPG werden dabei um die Information zu Staffel, Folge und Folgentitel ergänzt  - siehe rot umrandeter Bereich in nachfolgender Grafik des Info-Fensters.
+
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image002.jpg|575x230px|Liste Aufnahmen]]
