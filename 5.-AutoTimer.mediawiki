@@ -44,11 +44,11 @@ Wenn der EPG Name zu sehr von dem Name bei Wunschliste.de abweicht gibt es einen
 Verwendet folgende AutoTimer Einstellungen:
 {| class="prettytable"
 |- 
-| Name 
-| Name von Wunschliste.de
+| Feld "Beschreibung"
+| Name von Wunschliste.de angeben
 |- 
-| Match 
-| Name oder Teil des EPG Namens
+| Feld "Finde in Titel" 
+| Name oder Teil des EPG-Namens angeben
 |}
 AutoTimer gibt es nach wie vor für OE2.0 und OE2.2
 
