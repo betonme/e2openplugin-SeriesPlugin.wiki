@@ -6,55 +6,38 @@ Dadurch werden beim Erstellen von Timern durch das AutoTimer-Plugin automatisch 
 |-
 |
 
-
-
-
 so sieht z.B. eine normale Timer-Liste ohne SeriesPlugin aus
 
 |
-[[image:Bild 12 - Timerliste 1a.jpg|378x339px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image013.jpg|378x339px|Timerliste ohne SP]]
 
 |-
 |
 
-
-
-
-
-
 so sieht z.B. eine normale Timer-Liste mit SeriesPlugin aus
-
-
 
 (ergänzt durch Staffel, Folge und Folgentitel)
 
 |
-[[image:Bild 13 - Timerliste 2a.jpg|378x347px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image014.jpg|378x347px|Timerliste mit SP]]
 
 |}
 
-
-
-
-
-
-
-
 Im Ergebnis erhält man dann eine sehr übersichtliche Aufnahme-Liste.
 
-[[image:Bild 2 - Liste Aufnahmen.jpg|605x285px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image001.jpg|605x285px|Liste Aufnahmen]]
 
 
 
 Dazu muss man in den Einstellungen des jeweiligen AutoTimers festlegen, dass beim Erstellen eines Aufnahme-Timers der Aufnahmetitel automatisch mit denSerieninformationen des SeriesPlugin ergänzt werden. Dazu muss in den Einstellungen des jeweiligen AutoTimers lediglich die Option „Serie beschriften“ (Option befindet sich ganz unten – erst auf Seite 2 sichtbar) aktiviert werden.
 
-[[image:Bild 11 - AT Serie beschriften.jpg|605x330px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image015.jpg|605x330px|AT Serie beschriften]]
 
 Wenn man diese Option nicht bei jedem neuen AutoTimer gesondert aktivieren möchte, kann man das in den globalen Einstellungen des AutoTimers als Standardwert für neue Timer festlegen.
 
 Dazu im AutoTimer-Plugin einfach die Menü-Taste drücken und die Option „Voreinstellungen neuer Timer bearbeiten“ aufrufen. Dort dann wieder ganz unten (evtl. erst auf Seite) die Option „Serien beschriften“ aktivieren und die Änderung mit der grünen Taste (OK) speichern.
 
-[[image:Bild 13 - AutoTimer Menue.jpg|494x309px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image016.jpg|494x309px|AutoTimer Menue]]
 
 Wenn der EPG Name zu sehr von dem Name bei Wunschliste.de abweicht gibt es einen Trick, so dass dieser Timer trotzdem umbenannt werden kann.
 
