@@ -18,40 +18,22 @@ Um zu einer Fernsehsendung  die zusätzlichen Informationen zu erhalten gibt es 
 * In der Kanalauswahl-Liste  Druck auf die Menü-Taste und Auswahl von „Serieninfo anzeigen (SP)“
 
 |
-[[image:Bild 10 - Kanallistenmenue.jpg|372x303px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image010.jpg|372x303px|Kanallistenmenue]]
 
 |-
 |
 * Nach Aufruf des Erweiterungen-Menüs durch Auswahl  von „Serien-Info anzeigen (SP)“
 
-
-
-
-
-
-
-
-
 |
-[[image:Bild 9 - Erweiterungsmenue.jpg|369x341px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image009.jpg|369x341px|Erweiterungsmenue]]
 
 |-
 |
 * Nach Aufruf des Erweiterungen-Menüs durch Auswahl  von „Prüfe Timerliste auf Serien Infos (SP)“
 
-
-
-
-
-
-
-
-
 |
 
-
 |}
-
 
 Bei Filmaufnahmen gibt es neben der Möglichkeit der Anzeige der zusätzlichen Informationen auch die Möglichkeit, die Aufnahme nachträglich unter Verwendung der zusätzlichen Informationen umzubenennen.
 
@@ -66,22 +48,16 @@ Bei Nutzung des Enhanced Movie Center (EMC) besteht dabei sogar die Möglichkeit
 
 von „Serieninfo anzeigen (SP)“
 
-
-
 |
-[[image:Bild 8 - Menue Filmauswahl.jpg|380x326px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image0012.jpg|380x326px|Menue Filmauswahl]]
 
 |-
 |
-
 
 * In den Aufnahmen bei ausgewählter Aufnahme nach Druck auf die Menü-Taste und Auswahl 
 
 von „Serie(n) umbenennen (SP)“
 
-
-
 |
-
 
 |}
