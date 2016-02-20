@@ -1,4 +1,16 @@
-<center>'''SeriesPlugin''' ein PlugIn von @betonme</center>
+SeriesPlugin ein PlugIn von @betonme
+<hr>
+<u>Inhaltsverzeichnis</u><br>
+&nbsp; [1. Einleitung]()<br>
+&nbsp; [ 2. Installation](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/2.-Installation)<br>
+&nbsp; [ 3. Einstellungen](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/3.-Einstellungen)<br>
+&nbsp; [ 4. Benutzung](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/4.-Benutzung)<br>
+&nbsp; [ 5. AutoTimer](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/5.-AutoTimer)<br>
+&nbsp; [ 6. FAQ](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/FAQ)<br>
+&nbsp; [ 7. Tipps](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/Tipps)
+<hr>
+
+<u><b>1. Einleitung</b></u>
 
 SeriesPlugin ist ein Plugin zum automatischen Erkennen der Serieninformationen zu:
 
@@ -6,7 +18,7 @@ SeriesPlugin ist ein Plugin zum automatischen Erkennen der Serieninformationen z
 * zu einer gespeicherten Aufnahme
 * zu einem geplanten Aufnahme-Timer
 
-Dabei ergänzt SeriesPlugin die vorliegenden EPG-Daten mittels Abfrage einer Datenbank im Internet unter Nutzung der Daten von [http://www.wunschliste.de/ www.wunschliste.de] und [http://www.fernsehserien.de/ www.fernsehserien.de] mit folgenden Informationen:
+Dabei ergänzt SeriesPlugin die vorliegenden EPG-Daten mittels Abfrage einer Datenbank im Internet unter Nutzung der Daten von http://www.wunschliste.de und http://www.fernsehserien.de mit folgenden Informationen:
 
 * Staffel-Nummer (Season)
 * Folgen-Nummer  (Episode) 
@@ -16,11 +28,11 @@ Diese Informationen können dann u.a. genutzt werden, um aktivierte AutoTimer, b
 
 Beispiel eines normalen Aufnahme-Titels für eine aufgezeichnete Fernsehserie:     
 
-''    The Big Bang Theory''
+ __'The Big Bang Theory'__
 
 Mit Hilfe des SeriesPlugins wird daraus dann folgender Aufnahme-Titel:
 
-''    The Big Bang Theory - S09E01 - Ehevollzug!''
+ __'The Big Bang Theory - S09E01 - Ehevollzug!'__
 
 Somit ist es möglich, in eine unsortierte Aufnahmeliste sehr schnell Ordnung zu bringen.
 
