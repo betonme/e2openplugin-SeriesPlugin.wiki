@@ -50,3 +50,10 @@ Verwendet folgende AutoTimer Einstellungen:
 | Match 
 | Name oder Teil des EPG Namens
 |}
+AutoTimer gibt es nach wie vor für OE2.0 und OE2.2
+
+OE2.2
+[[https://github.com/opendreambox/enigma2-plugins/tree/master/autotimer]]
+
+OE2.0
+[[https://github.com/opendreambox/enigma2-plugins/tree/4.0/autotimer]]
