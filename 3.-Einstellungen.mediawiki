@@ -2,13 +2,13 @@ Nach der Installation sind die SeriesPlugin-Einstellungen  unter „Erweiterunge
 
 
 
-[[image:Picture 4|544x392px|C:\Users\Sven\AppData\Local\Microsoft\Windows\INetCache\Content.Word\Bild 1.jpg]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image005.jpg|544x392px|Erweiterungen]]
 
 
 
 Nach dem Öffnen des Einstellungsfensters bieten sich zahlreiche Optionen, die nachfolgend erläutert werden.
 
-[[image:Bild 2 - Einstellungen 1.jpg|605x338px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image006.jpg|605x338px]]
 
 {| class="prettytable"
 |-
@@ -214,7 +214,7 @@ Nein – Bestehende Aufnahmen werden nicht umbenannt. Nur der Eintrag der Meta D
 |}
 
 
-[[image:Bild 3 - Einstellungen 2.jpg|605x339px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image007.jpg|605x339px]]
 
 {| class="prettytable"
 |-
@@ -381,7 +381,7 @@ Angabe der zu verwendenden Vorlage-Datei für den Aufnahmetitel
 |}
 
 
-[[image:Bild 4 - Einstellungen 3.jpg|605x338px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image008.jpg|605x338px]]
 
 {| class="prettytable"
 |-
@@ -488,7 +488,7 @@ Bei Aufruf des Kanal-Editors wird man darauf hingewiesen, dass die Zuordnung jew
 
 Links befinden sich die Sender der Dreambox und rechts die zugewiesenen Web-Kanäle.
 
-[[image:Bild 5 - Kanaleditor.jpg|605x340px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image009.jpg|605x340px|Kanaleditor]]
 
    Erläuterung zu den möglichen Tasten-Befehlen im Kanal-Editor:
 
@@ -509,27 +509,12 @@ Das Start Bouquet im Kanal-Editor wird in den Einstellungen in der Option „Hau
 OK
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 |
 Mit OK kann man einen Kanal zuweisen. 
 
 Dabei sind auch mehrere Zuordnungen parallel möglich.
 
 Das ist sinnvoll bei doppelt genutzten Kanälen. Bsp: Nick / Comedy Central 
-
-
 
 |-
 |
