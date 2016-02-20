@@ -1,6 +1,4 @@
-Das SeriesPlugin dient der Erkennung von zusätzlichen Informationen (Staffel, Folge, Folgentitel) 
-
-zu einer laufenden Fernsehsendung, zu einer Fernsehsendung in der EPG-Liste, zu einer Aufnahme sowie zu geplanten Timern.
+Das SeriesPlugin dient der Erkennung von zusätzlichen Informationen (Staffel, Folge, Folgentitel) zu einer laufenden Fernsehsendung, zu einer Fernsehsendung in der EPG-Liste, zu einer Aufnahme sowie zu geplanten Timern.
 
 Um zu einer Fernsehsendung  die zusätzlichen Informationen zu erhalten gibt es verschiedene Möglicheiten, die jedoch immer von den getätigten SeriesPlugin-Einstellungen abhängig sind.
 
@@ -10,8 +8,19 @@ Um zu einer Fernsehsendung  die zusätzlichen Informationen zu erhalten gibt es 
 * Im Einfach-EPG nach Druck auf die Menü-Taste (zeigt direkt das SeriesPlugin-Info-Fenster)
 
 |-
-| colspan="2" |
+|
 * Im normalen TV-Modus langer Druck der Info-Taste und Auswahl von „Serieninfo anzeigen (SP)“
+
+|rowspan="3" |
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image011.jpg|369x341px|Erweiterungsmenue]]
+
+|-
+|
+* Nach Aufruf des Erweiterungen-Menüs durch Auswahl  von „Serien-Info anzeigen (SP)“
+
+|-
+|
+* Nach Aufruf des Erweiterungen-Menüs durch Auswahl  von „Prüfe Timerliste auf Serien Infos (SP)“
 
 |-
 |
@@ -19,19 +28,6 @@ Um zu einer Fernsehsendung  die zusätzlichen Informationen zu erhalten gibt es 
 
 |
 [[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image010.jpg|372x303px|Kanallistenmenue]]
-
-|-
-|
-* Nach Aufruf des Erweiterungen-Menüs durch Auswahl  von „Serien-Info anzeigen (SP)“
-
-|
-[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image011.jpg|369x341px|Erweiterungsmenue]]
-
-|-
-|
-* Nach Aufruf des Erweiterungen-Menüs durch Auswahl  von „Prüfe Timerliste auf Serien Infos (SP)“
-
-|
 
 |}
 
@@ -42,22 +38,19 @@ Bei Nutzung des Enhanced Movie Center (EMC) besteht dabei sogar die Möglichkeit
 {| class="prettytable"
 |-
 |
+* In den Aufnahmen bei ausgewählter Aufnahme nach Druck auf die Menü-Taste und Auswahl von „Serieninfo anzeigen (SP)“
 
 
-* In den Aufnahmen bei ausgewählter Aufnahme nach Druck auf die Menü-Taste und Auswahl 
 
-von „Serieninfo anzeigen (SP)“
 
-|
+|rowspan="2" |
 [[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image012.jpg|380x326px|Menue Filmauswahl]]
 
 |-
 |
 
-* In den Aufnahmen bei ausgewählter Aufnahme nach Druck auf die Menü-Taste und Auswahl 
 
-von „Serie(n) umbenennen (SP)“
+* In den Aufnahmen bei ausgewählter Aufnahme nach Druck auf die Menü-Taste und Auswahl von „Serie(n) umbenennen (SP)“
 
-|
 
 |}
