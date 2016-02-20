@@ -25,7 +25,7 @@ Um zu einer Fernsehsendung  die zusätzlichen Informationen zu erhalten gibt es 
 * Nach Aufruf des Erweiterungen-Menüs durch Auswahl  von „Serien-Info anzeigen (SP)“
 
 |
-[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image009.jpg|369x341px|Erweiterungsmenue]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image011.jpg|369x341px|Erweiterungsmenue]]
 
 |-
 |
@@ -49,7 +49,7 @@ Bei Nutzung des Enhanced Movie Center (EMC) besteht dabei sogar die Möglichkeit
 von „Serieninfo anzeigen (SP)“
 
 |
-[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image011.jpg|380x326px|Menue Filmauswahl]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image012.jpg|380x326px|Menue Filmauswahl]]
 
 |-
 |
