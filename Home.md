@@ -1,4 +1,4 @@
-SeriesPlugin ein PlugIn von @betonme
+**SeriesPlugin** ein PlugIn von @betonme
 <hr>
 <u>Inhaltsverzeichnis</u><br>
 &nbsp; [1. Einleitung]()<br>
@@ -28,11 +28,11 @@ Diese Informationen können dann u.a. genutzt werden, um aktivierte AutoTimer, b
 
 Beispiel eines normalen Aufnahme-Titels für eine aufgezeichnete Fernsehserie:     
 
- __'The Big Bang Theory'__
+&nbsp; _'The Big Bang Theory'_
 
 Mit Hilfe des SeriesPlugins wird daraus dann folgender Aufnahme-Titel:
 
- __'The Big Bang Theory - S09E01 - Ehevollzug!'__
+&nbsp; _'The Big Bang Theory - S09E01 - Ehevollzug!'_
 
 Somit ist es möglich, in eine unsortierte Aufnahmeliste sehr schnell Ordnung zu bringen.
 
