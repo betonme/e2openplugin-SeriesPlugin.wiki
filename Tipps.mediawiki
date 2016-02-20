@@ -4,59 +4,44 @@ Um im LiveTV schnellen Zugriff auf das Serien-Info-Fenster des SeriesPlugin zu b
 |-
 |
 
-
 Im QuickButton-Plugin wählt man dazu die Taste aus, die man mit einer Plugin-Funktion verknüpfen will.
 
 
-
 Hier z.B. die Info-Taste lang (also langes Drücken auf die Info-Taste)
-
-
 
 Nach Auswahl der Taste geht es mit „OK“ weiter zur Auswahl der gewünschten Plugin-Funktion
 
 (siehe nächstes Bild)
 
 |
-[[image:Bild 14 - QuickButton 1.jpg|378x359px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image017.jpg|378x359px|QuickButton 1]]
 
 |-
 |
 
-
 Nach Auswahl der Taste und Bestätigung mit „OK“ wird die Auswahlliste der möglichen Plugin-Funtionen angezeigt
-
-
 
 Hier kann dann z.B. die Option „Serien-Info anzeigen (SP)“ der „Info-Taste lang“ zugewiesen werden.
 
-
-
 Zugewiesene Optionen werden dabei mit einem grünen Punkt gekennzeichnet.
-
-
 
 Es können auch mehrere Optionen zugewiesen werden.
 
 Dabei erscheint dann beim Drücken der jeweiligen Taste ein gesondertes Auswahlmenü mit den aktivierten Optionen
 
-
-
 |
-[[image:Bild 14 - QuickButton 2.jpg|378x334px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image018.jpg|378x334px|QuickButton 2]]
 
 |-
 |
 Hinweis:  
 
-
-
 sollte die abgebildete Option „Serien-Info anzeigen (SP) nicht in der Auswahlliste bei QuickButton zu sehen sein, kann die Option über die blaue Taste „Einstellungen“ mit der Option „Plugin hinzufügen“ und anschließender Auswahl in die Liste aufgenommen werden
 
 |
-[[image:Bild 14 - QuickButton 3.jpg|378x260px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image019.jpg|378x260px|QuickButton 3]]
 
-[[image:Bild 14 - QuickButton 4.jpg|378x332px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image020.jpg|378x332px|QuickButton 4]]
 
 |}
 
