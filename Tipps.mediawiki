@@ -30,7 +30,7 @@ Es können auch mehrere Optionen zugewiesen werden.
 Dabei erscheint dann beim Drücken der jeweiligen Taste ein gesondertes Auswahlmenü mit den aktivierten Optionen
 
 |
-[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image018.jpg|378x334px|link:https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image018.jpg]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image018.jpg|378x334px|link=https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image018.jpg]]
 
 |-
 |
