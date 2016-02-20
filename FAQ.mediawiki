@@ -1,4 +1,4 @@
-Problem: ein Timer bzw. eine Aufnahme hat keine Serieninformationen
+Problem: bei einem Timer bzw. einer Aufnahme wurden keine Serieninformationen ergänzt
 
 Lösungsmöglichkeiten:
 
