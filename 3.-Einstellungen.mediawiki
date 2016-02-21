@@ -490,7 +490,7 @@ Links befinden sich die Sender der Dreambox und rechts die zugewiesenen Web-Kan�
 
 [[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image009.jpg|605x340px|Kanaleditor]]
 
-   Erläuterung zu den möglichen Tasten-Befehlen im Kanal-Editor:
+Erläuterung zu den möglichen Tasten-Befehlen im Kanal-Editor:
 
 {| class="prettytable"
 |-
