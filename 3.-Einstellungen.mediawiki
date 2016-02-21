@@ -317,7 +317,7 @@ Prüft ob zu dem timer auch ein EPG Eintrag vorhanden ist.
 Sinnvoll wenn Sendungen verschoben werden, um doppelte Aufnahmen zu verhindern.
 |-
 |
-Add tag 'SeriesPlugin' to timer
+Füge TAG 'SeriesPlugin' zu Timer hinzu
 |
 Dadurch erkennt SeriesPlugin beim Prüfen der Timerliste, ob ein Timer bereits durch SP umbenannt wurde.
 Somit werden Mehrfachumbenennungen vermieden. Der Standard-Wert ist 'ja'.<br>
@@ -338,14 +338,9 @@ Zeigt ein Hinweis-Fenster nach dem erfolgreichen Erstellen von Timern
 |-
 |
 Anzeigedauer Timer Popup
-
 |
-Legt fest, nach wie viel Sekunden das Popup-Fenster automatisch ausgeblendet wird (in Sekunden)
-
-
-
+Legt fest, nach wie viel Sekunden das Popup-Fenster automatisch ausgeblendet wird (in Sekunden)<br>
 Nur sichtbar, wenn vorherige Option gesetzt ist
-
 |-
 |
 Zeitlimit für Anfragen zum Proxy (Sekunden)
@@ -355,7 +350,7 @@ Gibt an, wie lange SP maximal versucht, die Serien-Informationen aus dem Interne
 
 |-
 |
-Timeout for Warnings Popups
+Anzeigedauer Warnungen (Popup)
 |
 Gibt an, wie lange das Fenster für Warnhinweise angezeigt wird:<br>
  -1  = dauerhaft anzeigen
@@ -372,7 +367,7 @@ Gibt an, wie lange das Fenster für Warnhinweise angezeigt wird:<br>
 |
 Alternative Kanalnamen Datei
 |
-In der angegeben Datei werden alternativ die Kanalzuordnungen gespeichert – sonst in der etc/enigma2/ <nowiki>seriesplugin_channels.xm</nowiki>l
+In der angegeben Datei werden alternativ die Kanalzuordnungen gespeichert – sonst in der etc/enigma2/seriesplugin_channels.xml
 |-
 |
 Episoden-Vorlage Datei
@@ -425,18 +420,14 @@ Gibt Debug-Informationen während der Nutzung in einer laufenden Shell-Sitzung (
 Debug: Protokolldatei erstellen (Log)
 
 |
-Aktiviert die Erstellung einer Logdatei zur Fehleranalyse (in den Einstellungen kann diese Datei über die blaue Taste aufgerufen werden)
-
-
-
-<nowiki>http://wiki.blue-panel.com/index.php/Enigma2_Ausgaben_protokollieren</nowiki>
-
+Aktiviert die Erstellung einer Logdatei zur Fehleranalyse (in den Einstellungen kann diese Datei über die blaue Taste aufgerufen werden)<br>
+http://wiki.blue-panel.com/index.php/Enigma2_Ausgaben_protokollieren
 |-
 |
 Debug: Protokolldatei Pfad
 
 |
-Gibt Pfad und Dateinamen der Log-Datei an (Standard: /tmp<nowiki>/seriesplugin.lo</nowiki>g)
+Gibt Pfad und Dateinamen der Log-Datei an (Standard: /tmp/seriesplugin.log)
 
 Diese Option ist nur sichtbar, wenn die vorherige Option „Debug: Protokolldatei erstellen (Log)“ aktiviert ist
 
@@ -445,12 +436,8 @@ Diese Option ist nur sichtbar, wenn die vorherige Option „Debug: Protokolldate
 AT: Schreibe Debug Nachrichten (Shell)
 
 |
-Gibt Debug-Informationen bei der Arbeit mit dem AutoTimer in einer laufenden Shell-Sitzung (Telnet) aus.
-
-
-
-<nowiki>http://wiki.blue-panel.com/index.php/Enigma2_Ausgaben_protokollieren</nowiki>
-
+Gibt Debug-Informationen bei der Arbeit mit dem AutoTimer in einer laufenden Shell-Sitzung (Telnet) aus.<br>
+http://wiki.blue-panel.com/index.php/Enigma2_Ausgaben_protokollieren
 |-
 |
 AT: Protokolldatei erstellen (Log)
