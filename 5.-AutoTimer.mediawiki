@@ -6,8 +6,9 @@ Dadurch werden beim Erstellen von Timern durch das AutoTimer-Plugin automatisch 
 |-
 |
 
-so sieht z.B. eine normale Timer-Liste<br>
-ohne SeriesPlugin aus
+so sieht z.B. eine normale<br>
+Timer-Liste ohne<br>
+SeriesPlugin aus
 
 |
 [[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image013.jpg|378x339px|Timerliste ohne SP]]
@@ -15,8 +16,8 @@ ohne SeriesPlugin aus
 |-
 |
 
-so sieht z.B. eine Timer-Liste mit <br>
-SeriesPlugin aus<br>
+so sieht dann eine Timer-Liste<br>
+mit SeriesPlugin aus<br>
 (ergänzt durch Staffel, Folge und Folgentitel)
 
 |
