@@ -46,12 +46,12 @@ Wenn der EPG Name zu sehr von dem Name bei Wunschliste.de abweicht gibt es einen
 Verwendet in einem solchen Fall folgende AutoTimer Einstellungen:
 {| class="prettytable"
 |- 
-| Feld "Beschreibung"
-| Name von Wunschliste.de angeben
-| rowspan="2" | Grafik für AT-Einstellungen
+| im Feld "Beschreibung"
+| den bei Wunschliste.de angegebenen Namen eintragen
+| rowspan="2" | [[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image021.jpg|378x339px|AT-Einstellungen]]
 |- 
-| Feld "Finde in Titel" 
-| Name oder Teil des EPG-Namens angeben
+| im Feld "Finde in Titel" 
+| den EPG-Namen oder einen Teil des EPG-Namens angeben
 |}
 <br>
 Das AutoTimer-Plugin gibt es nach wie vor für:<br>
