@@ -313,15 +313,17 @@ Prüfe Timer auf entsprechenden EPG Eintrag
 
 |
 Prüft ob zu dem timer auch ein EPG Eintrag vorhanden ist.
-
-
-
 Sinnvoll wenn Sendungen verschoben werden, um doppelte Aufnahmen zu verhindern.
-
+|-
+|
+Add tag 'SeriesPlugin' to timer
+|
+Dadurch erkennt SeriesPlugin beim Prüfen der Timerliste, ob ein Timer bereits durch SP umbenannt wurde.
+Somit werden Mehrfachumbenennungen vermieden. Der Standard-Wert ist 'ja'.<br>
+Sollte jemand diese nützliche Funktion dennoch nicht nutzen wollen, kann die Option mit "nein" deaktiviert werden.
 |-
 |
 Zeige Warnungen nach Timer Erstellung (Popup)
-
 |
 Zeigt ein Warnhinweis-Fenster, falls es beim Erstellen von Timern einen Fehler gab
 
@@ -352,18 +354,12 @@ Gibt an, wie lange SP maximal versucht, die Serien-Informationen aus dem Interne
 
 |-
 |
-Alternative Kanalnamen Datei
-
+Timeout for Warnings Popups
 |
-In der angegeben Datei werden alternativ die Kanalzuordnungen gespeichert – sonst in der etc/enigma2/ <nowiki>seriesplugin_channels.xm</nowiki>l
-
-|-
-|
-Episoden-Vorlage Datei
-
-|
-Angabe der zu verwendenden Vorlage-Datei für den Aufnahmetitel
-
+Gibt an, wie lange das Fenster für Warnhinweise angezeigt wird:<br>
+ -1  = dauerhaft anzeigen
+  0  = gar nicht anzeigen (?)
+  1+ = Dauer in Sekunden
 |}
 
 <h5>Einstellungen Seite 3:</h5>
@@ -371,6 +367,16 @@ Angabe der zu verwendenden Vorlage-Datei für den Aufnahmetitel
 [[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image008.jpg|605x338px]]
 
 {| class="prettytable"
+|-
+|
+Alternative Kanalnamen Datei
+|
+In der angegeben Datei werden alternativ die Kanalzuordnungen gespeichert – sonst in der etc/enigma2/ <nowiki>seriesplugin_channels.xm</nowiki>l
+|-
+|
+Episoden-Vorlage Datei
+|
+Angabe der zu verwendenden Vorlage-Datei für den Aufnahmetitel
 |-
 |
 Dateiverzeichnis-Vorlage Datei
