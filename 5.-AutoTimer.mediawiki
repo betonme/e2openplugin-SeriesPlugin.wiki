@@ -6,7 +6,8 @@ Dadurch werden beim Erstellen von Timern durch das AutoTimer-Plugin automatisch 
 |-
 |
 
-so sieht z.B. eine normale Timer-Liste ohne SeriesPlugin aus
+so sieht z.B. eine normale Timer-Liste<br>
+ohne SeriesPlugin aus
 
 |
 [[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image013.jpg|378x339px|Timerliste ohne SP]]
@@ -14,8 +15,8 @@ so sieht z.B. eine normale Timer-Liste ohne SeriesPlugin aus
 |-
 |
 
-so sieht z.B. eine normale Timer-Liste mit SeriesPlugin aus
-
+so sieht z.B. eine Timer-Liste mit <br>
+SeriesPlugin aus<br>
 (ergänzt durch Staffel, Folge und Folgentitel)
 
 |
@@ -41,11 +42,12 @@ Dazu im AutoTimer-Plugin einfach die Menü-Taste drücken und die Option „Vore
 
 Wenn der EPG Name zu sehr von dem Name bei Wunschliste.de abweicht gibt es einen Trick, so dass dieser Timer trotzdem umbenannt werden kann.
 
-Verwendet folgende AutoTimer Einstellungen:
+Verwendet in einem solchen Fall folgende AutoTimer Einstellungen:
 {| class="prettytable"
 |- 
 | Feld "Beschreibung"
 | Name von Wunschliste.de angeben
+| rowspan="2" | Grafik für AT-Einstellungen
 |- 
 | Feld "Finde in Titel" 
 | Name oder Teil des EPG-Namens angeben
