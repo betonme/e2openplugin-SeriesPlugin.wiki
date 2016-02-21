@@ -8,6 +8,8 @@ Nach der Installation sind die SeriesPlugin-Einstellungen  unter „Erweiterunge
 
 Nach dem Öffnen des Einstellungsfensters bieten sich zahlreiche Optionen, die nachfolgend erläutert werden.
 
+<h5>Einstellungen Seite 1:</h5>
+
 [[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image006.jpg|605x338px]]
 
 {| class="prettytable"
@@ -76,25 +78,25 @@ ERaw   = Angabe des kompletten von SP
 | colspan="2" |
 Beispiele zur Episoden-Vorlage für den Aufnahmetitel:<br>
 <pre>
-Org S01E01           =  „The Big Bang Theory S09E02“<br>
-Org S1E1             =  „The Big Bang Theory S9E2“<br>
-Org S01E01 Title     =  „The Big Bang Theory S09E02 Ehevollzug!“<br>
-Org S1E1 Title       =  „The Big Bang Theory S9E2 Ehevollzug!“<br>
-Org Title S01E01     =  „The Big Bang Theory Ehevollzug! S09E02“<br>
-Org Title S1E1       =  „The Big Bang Theory Ehevollzug! S9E2“<br>
-Org - S01E01 - Title =  „The Big Bang Theory - S09E02 - Ehevollzug!“<br>
-Org - S1E1 - Title   =  „The Big Bang Theory - S9E2 - Ehevollzug!“<br>
-Series S01E01 Title  =  „The Big Bang Theory S09E02 Ehevollzug!“<br>
+Org S01E01           =  „The Big Bang Theory S09E02“
+Org S1E1             =  „The Big Bang Theory S9E2“
+Org S01E01 Title     =  „The Big Bang Theory S09E02 Ehevollzug!“
+Org S1E1 Title       =  „The Big Bang Theory S9E2 Ehevollzug!“
+Org Title S01E01     =  „The Big Bang Theory Ehevollzug! S09E02“
+Org Title S1E1       =  „The Big Bang Theory Ehevollzug! S9E2“
+Org - S01E01 - Title =  „The Big Bang Theory - S09E02 - Ehevollzug!“
+Org - S1E1 - Title   =  „The Big Bang Theory - S9E2 - Ehevollzug!“
+Series S01E01 Title  =  „The Big Bang Theory S09E02 Ehevollzug!“
 </pre>
 Unterschied zwischen Org und Series (z.B. bei Serien, wo die Folge/Nr. schon im Titel steht):
 <pre>
 Org S01ERaw Title     =  „Sturm der Liebe (2395) S01E2395 Folge 2395“
-Series S01ERaw Title     =  „Sturm der Liebe S01E2395 Folge 2395“
+Series S01ERaw Title  =  „Sturm der Liebe S01E2395 Folge 2395“
 </pre>
 Beispiel zur Verwendung von ERaw bei Austrahlung von Doppelfolgen:
 <pre>
-Series S01E01 Title     = „Zoo S01E12 Das Heilmittel/Die letzte Hoffnung“
-Series S01ERaw Title    = „Zoo S01E12/13 Das Heilmittel/Die letzte Hoffnung“
+Series S01E01 Title   = „Zoo S01E12 Das Heilmittel/Die letzte Hoffnung“
+Series S01ERaw Title  = „Zoo S01E12/13 Das Heilmittel/Die letzte Hoffnung“
 </pre>
 Hinweis zum nachträglichen Umbenennen mit SeriesPlugin von bereits gespeicherten Aufnahmen:<br>
 
@@ -135,9 +137,9 @@ Bsp: <i>„20160111 - The Big Bang Theory - S09E02 - Ehevollzug!.ts“</i>
 Episoden-Vorlage Aufnahmeverzeichnis
 
 |
-Ähnlich wie bei der Episoden-Vorlage können auch hier Einstellungen für das verwendete Aufnahme-Verzeichnis verwendet werden
-
-Original = verwendeter Aufnahmepfad (dabei wird auch ein im AutoTimer anderes gewähltes Verzeichnis genutzt)
+Ähnlich wie bei der Episoden-Vorlage können auch hier Einstellungen für das verwendete Aufnahme-Verzeichnis verwendet werden<br>
+Original = verwendeter Aufnahmepfad <br>
+(dabei wird auch ein im AutoTimer anderes gewähltes Verzeichnis genutzt)
 
 |-
 | colspan="2" |
@@ -160,18 +162,14 @@ Original/Channel/Series Season Raw/
 Voreingestellte Staffel
 
 |
-1 
-
-Wenn keine Staffel ermittelt werden kann, wird für das Pattern {season} der eingestellte Wert gesetzt.
+1 - wenn keine Staffel ermittelt werden kann, wird für das Pattern {season} der eingestellte Wert gesetzt.
 
 |-
 |
 Voreingestellte Episode
 
 |
-1
-
-Wenn keine Episode ermittelt werden kann, wird für das Pattern {episode} der eingestellte Wert gesetzt.
+1 - wenn keine Episode ermittelt werden kann, wird für das Pattern {episode} der eingestellte Wert gesetzt.
 
 |-
 |
@@ -200,6 +198,7 @@ Nein – Bestehende Aufnahmen werden nicht umbenannt. Nur der Eintrag der Meta D
 
 |}
 
+<h5>Einstellungen Seite 2:</h5>
 
 [[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image007.jpg|605x339px]]
 
@@ -367,6 +366,7 @@ Angabe der zu verwendenden Vorlage-Datei für den Aufnahmetitel
 
 |}
 
+<h5>Einstellungen Seite 3:</h5>
 
 [[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image008.jpg|605x338px]]
 
@@ -462,6 +462,7 @@ Aktiviert die Erstellung einer Logdatei (Timer-Protokoll) von Enigma2 zur Fehler
 
 |}
 
+<h5>Web-Kanal-Zuweisung im Kanal-Editor:</h5>
 
 Zur erfolgreichen Nutzung des SeriesPlugins ist es erforderlich, die eigene verwendete Kanalliste im Plugin sogenannten Web-Kanälen zuzuordnen. Das ist erforderlich, damit das SeriesPlugin die genutzten Sender bei der Suche definitiv zuordnen kann.
 
@@ -477,7 +478,7 @@ Links befinden sich die Sender der Dreambox und rechts die zugewiesenen Web-Kan�
 
 [[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image009.jpg|605x340px|Kanaleditor]]
 
-   Erläuterung zu den möglichen Tasten-Befehlen im Kanal-Editor:
+<h5>Erläuterung zu den möglichen Tasten-Befehlen im Kanal-Editor:</h5>
 
 {| class="prettytable"
 |-
