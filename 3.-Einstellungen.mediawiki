@@ -10,7 +10,7 @@ Nach dem Öffnen des Einstellungsfensters bieten sich zahlreiche Optionen, die n
 
 <h5>Einstellungen Seite 1:</h5>
 
-[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image006.jpg|605x338px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image_einstellungen_1.jpg|605x338px|Einstellungen Seite 1]]
 
 {| class="prettytable"
 |-
@@ -200,7 +200,8 @@ Nein – Bestehende Aufnahmen werden nicht umbenannt. Nur der Eintrag der Meta D
 
 <h5>Einstellungen Seite 2:</h5>
 
-[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image007.jpg|605x339px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image_einstellungen_2.jpg|605x338px|Einstellungen Seite 2]]
+
 
 {| class="prettytable"
 |-
@@ -364,7 +365,7 @@ Gibt an, wie lange das Fenster für Warnhinweise angezeigt wird:<br>
 
 <h5>Einstellungen Seite 3:</h5>
 
-[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image008.jpg|605x338px]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image_einstellungen_3.jpg|605x338px|Einstellungen Seite 3]]
 
 {| class="prettytable"
 |-
