@@ -200,7 +200,7 @@ Nein – Bestehende Aufnahmen werden nicht umbenannt. Nur der Eintrag der Meta D
 
 <h5>Einstellungen Seite 2:</h5>
 
-[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image_einstellungen_2.jpg|605x338px|Einstellungen Seite 2]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/blob/Wiki/wiki/image_einstellungen_2.jpg|605x338px|Einstellungen Seite 2]]
 
 
 {| class="prettytable"
