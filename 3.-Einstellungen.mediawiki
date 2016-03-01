@@ -200,7 +200,7 @@ Nein – Bestehende Aufnahmen werden nicht umbenannt. Nur der Eintrag der Meta D
 
 <h5>Einstellungen Seite 2:</h5>
 
-[[https://github.com/betonme/e2openplugin-SeriesPlugin/blob/Wiki/wiki/image_einstellungen_2.jpg|605x338px|Einstellungen Seite 2]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image_einstellungen_2.jpg|605x338px|Einstellungen Seite 2]]
 
 
 {| class="prettytable"
@@ -217,7 +217,7 @@ Nur sichtbar, wenn vorherige Option „Erlaube umbenenen“ gesetzt ist
 
 |-
 |
-Wenn die Datei vorhanden ist, Dateinamen um ‘_‘ erweitern
+Anhängen ‘_‘ wenn die Datei vorhanden ist
 
 |
 Sofern eine Datei bereits vorhanden ist, die genauso heißt, wie die aktuelle Namensgebung durch SP, so wird der Dateiname um ein „_“ erweitert.
@@ -228,32 +228,7 @@ Nur sichtbar, wenn vorherige Option „Erlaube umbenenen“ gesetzt ist
 
 |-
 |
-Warnungen anzeigen nach Aufnahme(n) umbenennen (Popup)
-
-|
-Zeigt ein Warnhinweis-Fenster, falls es beim Umbenennungen Fehler gab
-
-|-
-|
-Erfolgreiches umbenennen von Aufnahme(n) anzeigen (Popup)
-
-|
-Zeigt ein Hinweis-Fenster nach dem erfolgreichen Umbenennen von Aufnahmen
-
-|-
-|
-Anzeigedauer Umbenennen Popup
-
-|
-Legt fest, nach wie viel Sekunden das Popup-Fenster automatisch ausgeblendet wird (in Sekunden)
-
-
-
-Nur sichtbar, wenn vorherige Option gesetzt ist
-
-|-
-|
-Maximale Zeichenabweichung um Folge(n) zu erkennen
+Maximale Zeitabweichung um Folge(n) zu erkennen
 
 |
 Standardwert liegt bei 15 Minuten
@@ -303,7 +278,7 @@ Bei Leistungsschwacher Hardware kann es ist sinnvoll dies einzuschalten
 
 |-
 |
-SeriesPlugin unabhängig vom AutoTimer ausführen
+Serien Infos suchen ohne AutoTimer (unabhängiger Modus)
 
 |
 Damit kann die Integration in den AutoTimer deaktiviert werden. Das SeriesPlugin sucht dann alle x Stunden (im Setup einstellbar) nach neuen Timern und entsprechenden Serieninformationen.
@@ -324,48 +299,29 @@ Somit werden Mehrfachumbenennungen vermieden. Der Standard-Wert ist 'ja'.<br>
 Sollte jemand diese nützliche Funktion dennoch nicht nutzen wollen, kann die Option mit "nein" deaktiviert werden.
 |-
 |
-Zeige Warnungen nach Timer Erstellung (Popup)
-|
-Zeigt ein Warnhinweis-Fenster, falls es beim Erstellen von Timern einen Fehler gab
-
-|-
-|
-Zeige fehlerfreie Timer Erstellung (Popup)
-
-|
-Zeigt ein Hinweis-Fenster nach dem erfolgreichen Erstellen von Timern
-
-|-
-|
-Anzeigedauer Timer Popup
-|
-Legt fest, nach wie viel Sekunden das Popup-Fenster automatisch ausgeblendet wird (in Sekunden)<br>
-Nur sichtbar, wenn vorherige Option gesetzt ist
-|-
-|
 Zeitlimit für Anfragen zum Proxy (Sekunden)
 
 |
 Gibt an, wie lange SP maximal versucht, die Serien-Informationen aus dem Internet abzurufen – nach dieser Zeit wird eine Abfrage automatisch mit einem „Time out“ beendet
-
+|-
+|
+Anzeigedauer für erfolgreiche Popups
+|
+Gibt an, wie lange das Fenster für erfolgreiche SP-Aktivitäten angezeigt wird:<br>
+ -1  = dauerhaft anzeigen
+  0  = gar nicht anzeigen 
+  1+ = Dauer in Sekunden
 |-
 |
 Anzeigedauer Warnungen (Popup)
 |
 Gibt an, wie lange das Fenster für Warnhinweise angezeigt wird:<br>
  -1  = dauerhaft anzeigen
-  0  = gar nicht anzeigen (?)
+  0  = gar nicht anzeigen
   1+ = Dauer in Sekunden
-|}
-
-<h5>Einstellungen Seite 3:</h5>
-
-[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image_einstellungen_3.jpg|605x338px|Einstellungen Seite 3]]
-
-{| class="prettytable"
 |-
 |
-Alternative Kanalnamen Datei
+Passende Kanal Datei
 |
 In der angegeben Datei werden alternativ die Kanalzuordnungen gespeichert – sonst in der etc/enigma2/seriesplugin_channels.xml
 |-
@@ -375,28 +331,29 @@ Episoden-Vorlage Datei
 Angabe der zu verwendenden Vorlage-Datei für den Aufnahmetitel
 |-
 |
-Dateiverzeichnis-Vorlage Datei
-
+Episoden-Vorlage Verzeichnis
 |
 Angabe der zu verwendenden Vorlage-Datei für das Aufnahme-Verzeichnis
-
 |-
 |
-AT: Abfrage automatisch
-
+AT: Poll automatisch
 |
 AutoTimer Option - Soll der AutoTimer nach einem Bootvorgang automatisch starten
-
 |-
 |
 AT: Startverzögerung (in Minuten)
-
 |
 AutoTimer Option - Zeitliche Verzögerung der automatischen Suche des AutoTimers nach einem Bootvorgang
+|}
 
+<h5>Einstellungen Seite 3:</h5>
+
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image_einstellungen_3.jpg|605x338px|Einstellungen Seite 3]]
+
+{| class="prettytable"
 |-
 |
-AT: Abfrage-Intervall (in Stunden)
+AT: Poll Abfrage (in Stunden)
 
 |
 AutoTimer Option - Legt fest, wie oft SeriesPlugin den AutoTimer auf neue Einträge prüft
@@ -433,14 +390,14 @@ Diese Option ist nur sichtbar, wenn die vorherige Option „Debug: Protokolldate
 
 |-
 |
-AT: Schreibe Debug Nachrichten (Shell)
+AT: Sende Debug Nachrichten (Shell)
 
 |
 Gibt Debug-Informationen bei der Arbeit mit dem AutoTimer in einer laufenden Shell-Sitzung (Telnet) aus.<br>
 http://wiki.blue-panel.com/index.php/Enigma2_Ausgaben_protokollieren
 |-
 |
-AT: Protokolldatei erstellen (Log)
+AT: Schreibe Fehlerprotokoll in Datei (Log)
 
 |
 Protokolliere die Ausgaben des Autotimers in einer Logdatei zur Fehleranalyse
@@ -449,7 +406,7 @@ Nur sichtbar, wenn vorherige Option gesetzt ist
 
 |-
 |
-E2: Aktiviere Debug-Aufzeichnung (Timer-Protokoll)
+E2: Aktiviere Aufnahmeprotokoll (Timer Protokoll)
 
 |
 Aktiviert die Erstellung einer Logdatei (Timer-Protokoll) von Enigma2 zur Fehleranalyse
