@@ -48,11 +48,12 @@ Verwendet in einem solchen Fall folgende AutoTimer Einstellungen:
 |- 
 | im Feld "Beschreibung"
 | den bei Wunschliste.de angegebenen Namen eintragen
-| rowspan="2" | [[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image021.jpg|378x339px|AT-Einstellungen]]
 |- 
 | im Feld "Finde in Titel" 
 | den EPG-Namen oder einen Teil des EPG-Namens angeben
 |}
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image021.jpg|378x339px|AT-Einstellungen]]
+
 
 <br>
 Das AutoTimer-Plugin gibt es nach wie vor für:<br>
