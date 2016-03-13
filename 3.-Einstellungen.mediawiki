@@ -474,6 +474,13 @@ Mit blau kann man eine Zuordnung aufheben
 rote Taste
 
 |
-Mit der roten Taste wird der Kanal-Editor beendet.
+Mit der roten Taste wird der Kanal-Editor beendet, ohne zu speichern.
+
+|-
+|
+grüne Taste
+
+|
+Mit der grünen Taste speichert Ihre Eure Änderungen und beendet den Kanal-Editor.
 
 |}
