@@ -6,8 +6,9 @@
 &nbsp; [ 3. Einstellungen](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/3.-Einstellungen)<br>
 &nbsp; [ 4. Benutzung](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/4.-Benutzung)<br>
 &nbsp; [ 5. AutoTimer](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/5.-AutoTimer)<br>
-&nbsp; [ 6. FAQ](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/FAQ)<br>
-&nbsp; [ 7. Tipps](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/Tipps)
+&nbsp; [ 6. XMLTV](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/6.-XMLTV)<br>
+&nbsp; [ 7. FAQ](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/FAQ)<br>
+&nbsp; [ 8. Tipps](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/Tipps)
 <hr>
 
 <u><b>1. Einleitung</b></u>
