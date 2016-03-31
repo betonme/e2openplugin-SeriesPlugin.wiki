@@ -66,7 +66,7 @@ DEP: [[http://dreamboxupdate.com/opendreambox/2.2/unstable/r0/dm7080/deb/]]<br>
 OE2.0<br>
 Info-Link:&nbsp; [[https://github.com/opendreambox/enigma2-plugins/tree/4.0/autotimer]]<br>
 Download: [[https://github.com/opendreambox/enigma2-plugins/tree/4.0]]<br>
-IPKG: [[http://dreamboxupdate.com/opendreambox/2.0.3/dm7020hd//]]<br>
+IPKG: [[http://dreamboxupdate.com/opendreambox/2.0.3/dm7020hd//]] (veraltet)<br>
 <br>
 Das AutoTimer-Plugin gibt es nicht als eigene Zip-Datei zum Downloaden.
 Hier kann nur die Zip-Datei für alle Plugins heruntergeladen werden. Anschließend können dann die relevanten Dateien aus dem Zip-Ordner des AutoTimers per FTP auf die Dreambox kopiert werden.
