@@ -44,3 +44,16 @@ sollte die abgebildete Option „Serien-Info anzeigen (SP) nicht in der Auswahll
 [[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image020.jpg|378x332px|QuickButton 4]]
 
 |}
+
+Staffeln mit dem AutoTimer filtern
+
+Lösung 1
+Arbeite mit Exclude Filtern 
+(S01E\d\d)
+Entfernt alle Folgen der ersten Staffel
+Aber alle weitere Staffel oder Timer ohne Angaben bleiben bestehen
+
+Lösung 2
+Für Include Filter
+\s((? !S\d\d)|(S01E\d\d))
+Zur Erklärung
