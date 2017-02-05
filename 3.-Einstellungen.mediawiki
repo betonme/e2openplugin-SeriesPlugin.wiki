@@ -50,6 +50,20 @@ Bei Drücken der MenüTaste im Kanalauswahlfenster erscheint ein Menü, in dem e
 
 |-
 |
+Serien-Info im Filmlisten Menü anzeigen
+
+|
+Bei Drücken der MenüTaste in der Filmliste erscheint ein Menü, in dem ein zusätzlicher Menüpunkt „Serieninfo (SP)“ angezeigt wird
+
+|-
+|
+Umbenennen im Filmlisten Menü anzeigen
+
+|
+Bei Drücken der MenüTaste in der Filmliste erscheint ein Menü, in dem ein zusätzlicher Menüpunkt „Film umbenennen (SP)“ angezeigt wird
+
+|-
+|
 Timerliste aus dem Erweiterten Menü prüfen
 
 |
@@ -166,7 +180,7 @@ Voreingestellte Staffel
 
 |-
 |
-Voreingestellte Episode
+Voreingestellte Folge/Episode
 
 |
 1 - wenn keine Episode ermittelt werden kann, wird für das Pattern {episode} der eingestellte Wert gesetzt.
@@ -180,11 +194,26 @@ Hier wird festgelegt, welche Zeichen im Titel entfernt werden sollen - Standard:
 
 |-
 |
+Schneide Serien Titel mit einem mal
+
+|
+??
+
+|-
+|
 Hauptbouquet für Kanal-Editor
 
 |
 Legt fest, welches Bouquet im Kanal-Editor als Startbouquet verwendet wird (Erläuterungen zum Kanal-Editor siehe unten)
 
+|}
+
+<h5>Einstellungen Seite 2:</h5>
+
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image_einstellungen_2.jpg|605x338px|Einstellungen Seite 2]]
+
+
+{| class="prettytable"
 |-
 |
 Datei(en) umbenennen
@@ -196,14 +225,6 @@ Ja - Erlaube das umbenennen von bestehenden Aufnahmen
 
 Nein – Bestehende Aufnahmen werden nicht umbenannt. Nur der Eintrag der Meta Datei wird angepasst
 
-|}
-
-<h5>Einstellungen Seite 2:</h5>
-
-[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image_einstellungen_2.jpg|605x338px|Einstellungen Seite 2]]
-
-
-{| class="prettytable"
 |-
 |
 Verwende ältere Dateinamen (ä to ae)
@@ -321,6 +342,14 @@ Gibt an, wie lange das Fenster für Warnhinweise angezeigt wird:<br>
   1+ = Dauer in Sekunden
 |-
 |
+Anzeigedauer Fehlermeldung(en) (Popup)
+|
+Gibt an, wie lange das Fenster für Fehlermeldungen angezeigt wird:<br>
+ -1  = dauerhaft anzeigen
+  0  = gar nicht anzeigen
+  1+ = Dauer in Sekunden
+|-
+|
 Passende Kanal Datei
 |
 In der angegeben Datei werden alternativ die Kanalzuordnungen gespeichert – sonst in der etc/enigma2/seriesplugin_channels.xml
@@ -334,6 +363,13 @@ Angabe der zu verwendenden Vorlage-Datei für den Aufnahmetitel
 Episoden-Vorlage Verzeichnis
 |
 Angabe der zu verwendenden Vorlage-Datei für das Aufnahme-Verzeichnis
+|}
+
+<h5>Einstellungen Seite 3:</h5>
+
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image_einstellungen_3.jpg|605x338px|Einstellungen Seite 3]]
+
+{| class="prettytable"
 |-
 |
 AT: Poll automatisch
@@ -344,13 +380,6 @@ AutoTimer Option - Soll der AutoTimer nach einem Bootvorgang automatisch starten
 AT: Startverzögerung (in Minuten)
 |
 AutoTimer Option - Zeitliche Verzögerung der automatischen Suche des AutoTimers nach einem Bootvorgang
-|}
-
-<h5>Einstellungen Seite 3:</h5>
-
-[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image_einstellungen_3.jpg|605x338px|Einstellungen Seite 3]]
-
-{| class="prettytable"
 |-
 |
 AT: Poll Abfrage (in Stunden)
