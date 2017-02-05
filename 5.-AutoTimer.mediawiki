@@ -58,9 +58,14 @@ Verwendet in einem solchen Fall folgende AutoTimer Einstellungen:
 <br>
 Das AutoTimer-Plugin gibt es nach wie vor für:<br>
 <br>
-OE2.2 (auch DreamOS genannt - bisher nur für Dreambox 820HD und 7080HD)<br>
+OE2.5 (auch DreamOS genannt - bisher nur für Dreambox 900, 7080HD, 820HD und 520/525)<br>
 Info-Link:&nbsp; [[https://github.com/opendreambox/enigma2-plugins/tree/master/autotimer]]<br>
 Download: [[https://github.com/opendreambox/enigma2-plugins]]<br>
+DEP: [[http://dreamboxupdate.com/opendreambox/2.5/unstable/r0/dm7080/deb/]]<br>
+<br>
+OE2.2 (auch DreamOS genannt - bisher nur für Dreambox 520/525, 820HD und 7080HD)<br>
+Info-Link:&nbsp; [[https://github.com/opendreambox/enigma2-plugins/tree/4.2/autotimer]]<br>
+Download: [[https://github.com/opendreambox/enigma2-plugins/tree/4.2]]<br>
 DEP: [[http://dreamboxupdate.com/opendreambox/2.2/unstable/r0/dm7080/deb/]]<br>
 <br>
 OE2.0<br>
