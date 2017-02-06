@@ -197,7 +197,7 @@ Hier wird festgelegt, welche Zeichen im Titel entfernt werden sollen - Standard:
 Schneide Serien Titel mit einem mal
 
 |
-??
+Alles nach einem Bindestrich im Serien-Titel wird abgeschnitten.
 
 |-
 |
