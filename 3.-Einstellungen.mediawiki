@@ -326,6 +326,11 @@ Zeitlimit für Anfragen zum Proxy (Sekunden)
 Gibt an, wie lange SP maximal versucht, die Serien-Informationen aus dem Internet abzurufen – nach dieser Zeit wird eine Abfrage automatisch mit einem „Time out“ beendet
 |-
 |
+SeriesPlugin bei Verbindungsfehler stoppen
+|
+Falls der Serienserver mal nicht antwortet (Verbindungsfehler/ProtocolError) wird jeder weitere Versuch, den Server abzufragen, verhindert. Ein erneuter Versuch erfolgt erst nach einem Neustart oder wenn man einmal im Setup war (man muss dabei nichts ändern und auch nichts abspeichern).
+|-
+|
 Anzeigedauer für erfolgreiche Popups
 |
 Gibt an, wie lange das Fenster für erfolgreiche SP-Aktivitäten angezeigt wird:<br>
@@ -358,11 +363,6 @@ In der angegeben Datei werden alternativ die Kanalzuordnungen gespeichert – so
 Episoden-Vorlage Datei
 |
 Angabe der zu verwendenden Vorlage-Datei für den Aufnahmetitel
-|-
-|
-Episoden-Vorlage Verzeichnis
-|
-Angabe der zu verwendenden Vorlage-Datei für das Aufnahme-Verzeichnis
 |}
 
 <h5>Einstellungen Seite 3:</h5>
@@ -370,6 +370,11 @@ Angabe der zu verwendenden Vorlage-Datei für das Aufnahme-Verzeichnis
 [[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image_einstellungen_3.jpg|605x338px|Einstellungen Seite 3]]
 
 {| class="prettytable"
+|-
+|
+Episoden-Vorlage Verzeichnis
+|
+Angabe der zu verwendenden Vorlage-Datei für das Aufnahme-Verzeichnis
 |-
 |
 AT: Poll automatisch
