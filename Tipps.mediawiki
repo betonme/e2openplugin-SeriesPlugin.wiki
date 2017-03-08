@@ -60,14 +60,14 @@ Zur Erklärung
 
 Mit regulären Ausdrücken sind weitere Varianten möglich.
 
-hier ein Beispiel mit 3 einzelnen Include Filtern (Episode 07 + 11-19 + 20-29) ist am Übersichtlichsten:
-S01E07
-S01E1[1-9]
-S01E2\d
+hier ein Beispiel mit 3 einzelnen Include Filtern (Episode 07 + 11-19 + 20-29) ist am Übersichtlichsten:<br>
+S01E07<br>
+S01E1[1-9]<br>
+S01E2\d<br>
 
-oder alle in einem Include-Filter (Einschließen):
-S01E(07|1[1-9]|2\d)
+oder alle in einem Include-Filter (Einschließen):<br>
+S01E(07|1[1-9]|2\d)<br>
 
-WICHTIG
+WICHTIG<br>
 \d enthält auch die 0 daher bei Ausschluss der 0 mit dem Bereich [1-9]
 
