@@ -45,7 +45,7 @@ sollte die abgebildete Option „Serien-Info anzeigen (SP) nicht in der Auswahll
 
 |}
 
-Staffeln mit dem AutoTimer filtern
+###Staffeln mit dem AutoTimer filtern
 
 Lösung 1
 Arbeite mit Exclude Filtern 
