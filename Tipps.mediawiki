@@ -14,7 +14,9 @@ Nach Auswahl der Taste geht es mit „OK“ weiter zur Auswahl der gewünschten 
 (siehe nächstes Bild)
 
 |
-[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image017.jpg|378x359px|QuickButton 1]]
+[[https://github.com/betonme/e2openplugin-SeriesPlugin/raw/master/wiki/image017.jpg|578x359px|QuickButton 1]]
+=========================================
+
 
 |-
 |
