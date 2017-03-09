@@ -47,20 +47,18 @@ sollte die abgebildete Option „Serien-Info anzeigen (SP) nicht in der Auswahll
 
 ==<span id="Alternate Section Title"></span>Staffeln/Episoden mit dem AutoTimer filtern==
 
-Lösung 1
-Arbeite mit Exclude Filtern 
-(S01E\d\d)
-Entfernt alle Folgen der ersten Staffel
-Aber alle weitere Staffel oder Timer ohne Angaben bleiben bestehen
+Lösung 1 - mit Exclude Filter (Ausschließen) <br>
+(S01E\d\d)<br>
+Schließt alles Folgen der 1. Staffel aus.<br>
+Aber alle weiteren Staffeln oder Timer ohne Angaben bleiben bestehen.
 
-Lösung 2
-Für Include Filter
+Lösung 2 - mit Include Filter (Einschließen)<br>
 \s((? !S\d\d)|(S01E\d\d))
-Zur Erklärung
+Schließt alle Folgen der 1. Staffel ein. Alle weiteren Staffeln werden ausgeschlossen.
 
-Mit regulären Ausdrücken sind weitere Varianten möglich.
+Mit regulären Ausdrücken sind aber noch weitere Varianten möglich.
 
-hier ein Beispiel mit 3 einzelnen Include Filtern (Episode 07 + 11-19 + 20-29) ist am Übersichtlichsten:<br>
+hier ein Beispiel mit 3 einzelnen (am übersichtlichsten) Include Filtern (Episode 07 + 11-19 + 20-29):<br>
 S01E07<br>
 S01E1[1-9]<br>
 S01E2\d<br>
