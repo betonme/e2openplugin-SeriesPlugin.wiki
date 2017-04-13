@@ -1,13 +1,14 @@
 **SeriesPlugin** ein PlugIn von @betonme
 <hr>
 <u>Inhaltsverzeichnis</u><br>
-&nbsp; [1. Einleitung]()<br>
-&nbsp; [ 2. Installation](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/2.-Installation)<br>
+
+&nbsp; [1. Einleitung]( )<br>
+&nbsp; [2.Installation](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/2.-Installation)<br>
 &nbsp; [ 3. Einstellungen](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/3.-Einstellungen)<br>
 &nbsp; [ 4. Benutzung](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/4.-Benutzung)<br>
 &nbsp; [ 5. AutoTimer](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/5.-AutoTimer)<br>
 &nbsp; [ 6. XMLTV](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/6.-XMLTV)<br>
-&nbsp; [ Alternative Dienste] (https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/Alternative-Dienste)<br>
+&nbsp; [ Alternative Dienste](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/Alternative-Dienste)<br>
 &nbsp; [ FAQ](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/FAQ)<br>
 &nbsp; [ Tipps](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/Tipps)
 <hr>
